@@ -35,4 +35,4 @@ elif opcao == 4 :
 elif opcao == 5 :
     print("Você decidiu ir de moto")
 else :
-    print("Opção inválid")
+    print("Opção inválida")
