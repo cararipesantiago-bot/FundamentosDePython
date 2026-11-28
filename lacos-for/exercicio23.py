@@ -8,6 +8,11 @@ print("|************************************|")
 print("")
 print("")
 
+numero = int(input("Digite um número"))
+print("")
 
-for x in range(0, 21, 2) :
-    print(f"a tabuada do dois é: {x}")
+print(f"A tabuada do {numero}: ")
+print("")
+
+for x in range(1, 11) :
+    print(f"{numero} x {x} = {numero * x}")

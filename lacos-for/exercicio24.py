@@ -8,59 +8,28 @@ print("|*******************************|")
 print("")
 print("")
 
-for x in range(0, 11, 1) :
-    print(f"Valor de x é {x}")
+# um dos jeitos
+# for x in range(1, 11) :
+#     print(f"Tabuada do {x}")
+
+#     print(f"{x} x 1 = {x * 1}")
+#     print(f"{x} x 2 = {x * 2}")
+#     print(f"{x} x 3 = {x * 3}")
+#     print(f"{x} x 4 = {x * 4}")
+#     print(f"{x} x 5 = {x * 5}")
+#     print(f"{x} x 6 = {x * 6}")
+#     print(f"{x} x 7 = {x * 7}")
+#     print(f"{x} x 8 = {x * 8}")
+#     print(f"{x} x 9 = {x * 9}")
+#     print(f"{x} x 10 = {x * 10}")
+#     print("")
+
+# preferência para evitar trabalho
+
+for x in range(1, 11) :
+    print(f"Tabuada do {x}")
+
+for i in range(1, 11) :
+    print(f"{x} x {i} = {x * i}")
 
 print("")
-print("")
-
-for x in range(0, 21, 2) :
-    print(f"Valor de x é {x}")
-
-print("")
-print("")
-
-for x in range(0, 31, 3) :
-    print(f"Valor de x é {x}")
-
-print("")
-print("")
-
-for x in range(0, 41, 4) :
-    print(f"Valor de x é {x}")
-
-print("")
-print("")
-
-for x in range(0, 51, 5) :
-    print(f"Valor de x é {x}")
-
-print("")
-print("")
-
-for x in range(0, 61, 6) :
-    print(f"Valor de x é {x}")
-
-print("")
-print("")
-
-for x in range(0, 71, 7) :
-    print(f"Valor de x é {x}")
-
-print("")
-print("")
-
-for x in range(0, 81, 8) :
-    print(f"Valor de x é {x}")
-
-print("")
-print("")
-
-for x in range(0, 91, 9) :
-    print(f"Valor de x é {x}")
-
-print("")
-print("")
-
-for x in range(0, 101, 10) :
-    print(f"Valor de x é {x}")

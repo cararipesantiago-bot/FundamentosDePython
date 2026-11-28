@@ -1,9 +1,11 @@
 Criação de cabeçarios no programa
+Manhã:
 Laços de repetições
     for
     while
     criação de menus
 
+Tarde:
 listas
 funções **
 limpar terminal/ funções
