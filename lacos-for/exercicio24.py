@@ -1,5 +1,8 @@
 # Faça um programa que imprima na tela a tabuada de 1 a 10.
 
+import os
+os.system("cls" if os.name == "nt" else "clear")
+
 print("")
 print("")
 print("|*******************************|")
@@ -29,7 +32,7 @@ print("")
 for x in range(1, 11) :
     print(f"Tabuada do {x}")
 
-for i in range(1, 11) :
-    print(f"{x} x {i} = {x * i}")
+    for i in range(1, 11) :
+        print(f"{x} x {i} = {x * i}")
 
-print("")
+    print("")
