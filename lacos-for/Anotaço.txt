@@ -1,0 +1,9 @@
+Criação de cabeçarios no programa
+Laços de repetições
+    for
+    while
+    criação de menus
+
+listas
+funções **
+limpar terminal/ funções
