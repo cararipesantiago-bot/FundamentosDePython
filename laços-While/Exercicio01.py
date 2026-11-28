@@ -33,7 +33,10 @@ while opcao != 0 :
         print(f"O resultado da multiplicação é {soma2}")
     elif opcao == 4 :
         soma3 = num1 / num2
-        print(f"O resultado da divisão é {soma3}")
+        if soma3 == 0 :
+            print("Valor indefinido - divisão por zero")
+        else:
+            print(f"O resultado da divisão é {soma3}")
     elif opcao == 0 :
         print("Sair do programa")
     else :
