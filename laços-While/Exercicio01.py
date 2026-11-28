@@ -8,8 +8,8 @@ print("|************************************|")
 print("")
 print("")
 
-num1 = float(input("Digite um número: "))
-num2 = float(input("Digite um número: "))
+num1 = float(input("Digite o primeiro número: "))
+num2 = float(input("Digite o segundo número: "))
 opcao = -1
 
 while opcao != 0 :
