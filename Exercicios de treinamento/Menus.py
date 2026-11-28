@@ -36,7 +36,7 @@ if opcao == 1 :
         print(f"\nA somatória dos números é: {soma}")
         print("")
 else :
-    numero = int(input("Digite um número"))
+    numero = int(input("Digite um número: "))
     print("")
 
     print(f"A tabuada do {numero}: ")
