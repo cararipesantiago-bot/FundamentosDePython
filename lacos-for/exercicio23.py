@@ -3,7 +3,7 @@
 print("")
 print("")
 print("|************************************|")
-print("|          Tabuada do 2              |")
+print("|     Tabuada do número escolhido    |")
 print("|************************************|")
 print("")
 print("")
